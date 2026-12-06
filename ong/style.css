@@ -807,3 +807,94 @@ section {
         font-size: 0.9rem;
     }
 }
+.secao-interativa {
+    padding: 50px 20px;
+    background-color: #f4f9ef;
+    text-align: center;
+}
+
+.secao-interativa h2 {
+    color: #367c39;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.secao-interativa p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.caixa-interativa {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 550px;
+    margin: 25px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #00000015;
+    text-align: left;
+}
+
+.caixa-interativa label {
+    font-weight: bold;
+    color: #367c39;
+}
+
+.caixa-interativa input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 2px solid #dddddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.caixa-interativa input:focus {
+    border-color: #367c39;
+}
+
+.caixa-interativa button {
+    background-color: #367c39;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.caixa-interativa button:hover {
+    background-color: #245c27;
+}
+
+.caixa-interativa small {
+    font-size: 13px;
+}
+
+#resultadoDoacao,
+#mensagemForm {
+    text-align: center;
+}
+
+#voluntariado {
+    background-color: #fff8e7;
+}
+
+@media (max-width: 600px) {
+    .secao-interativa {
+        padding: 30px 15px;
+    }
+
+    .secao-interativa h2 {
+        font-size: 23px;
+    }
+
+    .caixa-interativa {
+        padding: 20px;
+    }
+}
