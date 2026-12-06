@@ -24,6 +24,7 @@
                 <li><a href="#galeria">Galeria</a></li>
                 <li><a href="#doar">Como doar</a></li>
                 <li><a href="#contato">Contato</a></li>
+                
             </ul>
         </nav>
     </header>
@@ -309,6 +310,69 @@
                 <button type="submit" class="botao">Enviar mensagem</button>
             </form>
         </section>
+    <section class="secao-interativa" id="impacto">
+    <h2>Transforme sua doação em conhecimento</h2>
+
+    <p>Descubra quantos livros sua contribuição pode ajudar a adquirir para nossas crianças.</p>
+
+    <div class="caixa-interativa">
+        <label for="valorDoacao">Valor da doação (R$)</label>
+
+        <input type="number" id="valorDoacao"
+               min="1" step="0.01" placeholder="Ex: 50">
+
+        <button type="button" id="calcularDoacao">
+            Calcular impacto
+        </button>
+
+        <p id="resultadoDoacao"></p>
+
+        <small>Estimativa baseada no valor médio de R$ 25 por livro.</small>
+    </div>
+</section>
+
+<section class="secao-interativa" id="voluntariado">
+    <h2>Seja um voluntário</h2>
+
+    <p>Faça parte da Sementes do Saber e ajude a transformar vidas através da educação!</p>
+
+    <form id="formVoluntario" class="caixa-interativa">
+
+        <label for="nomeVoluntario">Nome completo</label>
+        <input type="text" id="nomeVoluntario"
+               placeholder="Seu nome" required>
+
+        <label for="emailVoluntario">E-mail</label>
+        <input type="email" id="emailVoluntario"
+               placeholder="Seu e-mail" required>
+
+        <small id="mensagemEmail"></small>
+
+        <label for="cep">CEP</label>
+        <input type="text" id="cep"
+               maxlength="9" inputmode="numeric"
+               pattern="[0-9]{5}-?[0-9]{3}"
+               placeholder="00000-000" required>
+
+        <small id="mensagemCep"></small>
+
+        <label for="endereco">Endereço</label>
+        <input type="text" id="endereco" required>
+
+        <label for="bairro">Bairro</label>
+        <input type="text" id="bairro" required>
+
+        <label for="cidade">Cidade</label>
+        <input type="text" id="cidade" required>
+
+        <label for="estado">Estado</label>
+        <input type="text" id="estado" required>
+
+        <button type="submit">Seja um voluntário</button>
+
+        <p id="mensagemForm"></p>
+    </form>
+</section>
     </main>
 
     <footer class="rodape">
@@ -326,6 +390,6 @@
 
         <p class="direitos">&copy; 2026 Sementes do Saber. Todos os direitos reservados.</p>
     </footer>
-
+<script src="script.js"></script>
 </body>
 </html>
